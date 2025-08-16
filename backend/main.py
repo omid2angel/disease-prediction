@@ -5,6 +5,8 @@ import joblib
 import numpy as np
 import statistics
 
+import utils.transport
+import utils.session
 # Loading Models and important data
 final_svm_model = joblib.load("models/svm_model.pkl")
 final_nb_model = joblib.load("models/nb_model.pkl")
